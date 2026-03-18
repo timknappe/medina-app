@@ -2,7 +2,7 @@
 
 I've build this project around 2023. With the advancements in AI that we got I tweaked some minor tooling and model choices.
 
-More info about this project and motivation can be found here: https://timknappe.dev/archive/using-aggregated-health-data
+More info about this project and motivation can be found [here](https://timknappe.dev/archive/using-aggregated-health-data).
 
 ## Setup Guide
 
