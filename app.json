@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "Medina",
+    "slug": "Medina",
+    "version": "1.0.0",
+    "plugins": [
+      [
+        "expo-sqlite",
+        {
+          "enableFTS": true,
+          "useSQLCipher": false,
+          "withSQLiteVecExtension": true
+        }
+      ]
+    ],
+    "newArchEnabled": true,
+    "ios": { "supportsTablet": false },
+    "android": { "package": "com.anonymous.Medina" }
+  }
+}
